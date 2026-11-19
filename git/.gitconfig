@@ -11,6 +11,7 @@
 
 [commit]
 	gpgsign = true
+	verbose = true
 
 [tag]
 	gpgsign = true
@@ -35,8 +36,19 @@
 	process = git-lfs filter-process
 	required = true
 
-# [pull]
-# 	rebase = true
+[fetch]
+	prune = true
+
+[checkout]
+	defaultRemote = origin
+
+[pull]
+	rebase = true
+
+[rebase]
+	updateRefs = true
+	autoSquash = true
+	autoStash = true
 
 [init]
 	defaultBranch = main
@@ -46,6 +58,7 @@
 
 [rerere]
 	enabled = true
+	autoUpdate = true
 
 [column]
 	ui = auto
@@ -72,6 +85,8 @@
 
 [diff]
 	algorithm = histogram
+	colorMoved = default
+	colorMovedWS = allow-indentation-change
 
 [merge]
 	conflictstyle = zdiff3
