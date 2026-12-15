@@ -30,6 +30,10 @@
 [credential]
 	helper = osxkeychain
 
+[credential "https://knot.nata.cafe"]
+	helper = 
+	helper = tangled --handle hacdias.com
+
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
