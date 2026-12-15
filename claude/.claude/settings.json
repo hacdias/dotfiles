@@ -41,5 +41,6 @@
   "tui": "fullscreen",
   "theme": "auto",
   "remoteControlAtStartup": false,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "switchModelsOnFlag": false
 }
