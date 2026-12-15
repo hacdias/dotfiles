@@ -1,4 +1,5 @@
 tap "hashicorp/tap"
+tap "netbirdio/tap"
 brew "act"
 brew "age"
 brew "bat"
@@ -92,6 +93,7 @@ cask "linearmouse"
 cask "macfuse"
 cask "minecraft"
 cask "monitorcontrol"
+cask "netbirdio/tap/netbird-ui", trusted: true
 cask "netnewswire"
 cask "ngrok"
 cask "nordvpn"
