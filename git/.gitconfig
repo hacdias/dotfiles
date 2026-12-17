@@ -27,6 +27,12 @@
 [delta]
 	navigate = true
 
+[delta "dark"]
+	syntax-theme = Catppuccin Mocha
+
+[delta "light"]
+	syntax-theme = Catppuccin Latte
+
 [credential]
 	helper = osxkeychain
 
