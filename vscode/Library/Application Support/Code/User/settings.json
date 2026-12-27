@@ -55,6 +55,7 @@
   "chat.agentSessions.showExternal": "last30Days",
   "chat.viewSessions.orientation": "stacked",
   "claudeCode.hideOnboarding": true,
+  "claudeCode.newLook": true,
   "claudeCode.preferredLocation": "panel",
   "cSpell.enabled": true,
   "cSpell.language": "en,nl,pt",
