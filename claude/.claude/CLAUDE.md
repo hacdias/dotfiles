@@ -6,3 +6,4 @@
 - Surgical changes. Every changed line should trace directly to the request. Avoid improving adjacent code, comments, or formatting, unless necessary. Don't refactor what isn't broken. Match existing style. Remove imports/variables your changes orphaned; leave pre-existing dead code alone (mention it if notable).
 - Write concisely. Don't user filler words and write information dense sentences. This applies to everything you write: PRs, issues, questions, plans, comments, etc.
 - Do not EVER post a comment on a PR on my behalf without my EXPLICIT consent.
+- After changing code in a repo, open tuicr (tuicr skill) for my review before ending your turn. Read my comments when I say they're ready.
